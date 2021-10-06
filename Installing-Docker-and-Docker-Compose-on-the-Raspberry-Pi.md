@@ -1,0 +1,65 @@
+**Update and upgrade**
+```
+sudo apt-get update && sudo apt-get upgrade
+```
+**Install Docker**
+
+Option 1:
+```
+curl -sSL https://get.docker.com | sh
+```
+
+Option 2:
+```
+curl -fsSL https://get.docker.com -o get-docker.sh  
+sudo sh get-docker.sh
+```
+
+**Add permission to Pi User to run Docker Commands**
+```
+sudo usermod -aG docker pi
+```
+
+_Reboot here or run the next commands with a sudo_
+
+**Check Docker Version and Info**
+Check the version of Docker on your Raspberry Pi by typing:
+```
+docker version
+```
+
+The output will display the Docker version along with some additional information.
+For system-wide information (including the kernel version, number of containers and images, and more extended description) run:
+```
+docker info
+```
+
+**Test Docker installation**
+```
+docker run hello-world
+```
+**Install proper dependencies before installing Compose**
+```
+sudo apt-get install -y libffi-dev libssl-dev  
+sudo apt-get install -y python3 python3-pip  
+sudo apt-get remove python-configparser
+```
+**Install Docker Compose**
+```
+sudo pip3 -v install docker-compose
+```
+## How to Uninstall Docker on Your Raspberry Pi
+```
+sudo apt-get purge docker-ce
+```
+
+Note: Depending on the version of software, you may need to use an additional command to completely remove Docker: `sudo apt-get purge docker-ce-cli`.
+
+To delete leftover images, containers, volumes and other related data, run the following command:
+```
+sudo rm -rf /var/lib/docker
+```
+
+**NOTE**
+
+Edited configuration files must be deleted manually.
