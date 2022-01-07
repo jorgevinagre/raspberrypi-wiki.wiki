@@ -48,6 +48,13 @@ sudo apt-get remove python-configparser
 ```
 sudo pip3 -v install docker-compose
 ```
+
+**(Optional) Enable the Docker system service to start your containers on boot**
+
+```
+sudo systemctl enable docker
+```
+
 ## How to Uninstall Docker on Your Raspberry Pi
 ```
 sudo apt-get purge docker-ce
@@ -63,3 +70,5 @@ sudo rm -rf /var/lib/docker
 **NOTE**
 
 Edited configuration files must be deleted manually.
+
+Source [How To Install Docker and Docker-Compose On Raspberry Pi](https://dev.to/elalemanyo/how-to-install-docker-and-docker-compose-on-raspberry-pi-1mo)
