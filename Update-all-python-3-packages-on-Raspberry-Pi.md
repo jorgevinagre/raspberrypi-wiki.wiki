@@ -1,31 +1,33 @@
 Update PIP 
 
->sudo pip3 install --upgrade pip 
+```bash
+sudo pip3 install --upgrade pip 
+```
 
- 
+List outdated packges
 
-List outdated packges 
+```bash
+sudo pip3 list -o --format columns 
+```
 
->sudo pip3 list -o --format columns 
+Update python packages
 
- 
+```bash
+sudo pip3 freeze — local | grep -v '^\-e' | cut -d = -f 1 | xargs -n1 sudo pip3 install -U 
+```
 
-Update python packages 
+Other packges  :
 
->sudo pip3 freeze — local | grep -v '^\-e' | cut -d = -f 1 | xargs -n1 sudo pip3 install -U 
+```bash
+sudo pip3 install --upgrade [package name] 
+```
 
- 
+Numpy
 
-Other packges  
+Optional - [pip3 uninstall numpy]
 
->sudo pip3 install --upgrade [package name] 
+```bash
+sudo apt install libatlas3-base  
 
-
-Numpy 
-
-Optional - [pip3 uninstall numpy] 
-
->sudo apt install libatlas3-base  
-
->sudo pip3 install --upgrade numpy
-
+sudo pip3 install --upgrade numpy
+```
