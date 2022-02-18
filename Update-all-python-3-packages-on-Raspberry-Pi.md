@@ -1,4 +1,6 @@
-Update PIP 
+# Update all python3 packages on Raspberry Pi
+
+Update PIP
 
 ```bash
 sudo pip3 install --upgrade pip 
