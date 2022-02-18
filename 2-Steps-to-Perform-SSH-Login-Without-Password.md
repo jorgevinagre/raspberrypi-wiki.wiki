@@ -1,3 +1,5 @@
+# How to use Windows 10's built-in OpenSSH to automatically SSH into a remote Linux machine
+
 [Here](https://www.hanselman.com/blog/HowToUseWindows10sBuiltinOpenSSHToAutomaticallySSHIntoARemoteLinuxMachine.aspx) is the original article
 
 **It is very easy to perform SSH login to the remote server without prompting a password.**
@@ -6,7 +8,7 @@ With a help of utilities from OpenSSH package, you can generate authentication k
 
 Just two simple steps separate you from the possibility of connecting to a remote server without prompting a password.
 
-#### Step 1: Generate a key pair on the local machine (Windows)
+## Step 1: Generate a key pair on the local machine (Windows)
 
 Use ssh-keygen to generate authentication keys for SSH.
 
@@ -33,7 +35,7 @@ The key's randomart image is:
 
 
 
-#### Step 2: Install your public key on the remote machine  
+## Step 2: Install your public key on the remote machine  
 
 
 >type C:\Users\user\.ssh\id_rsa.pub | ssh pi@tiny-raspberrypi  'cat >> .ssh/authorized_keys'

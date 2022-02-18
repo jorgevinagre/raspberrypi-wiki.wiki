@@ -1,6 +1,8 @@
+# Headless raspberry pi setup
+
 This post is intended to give general loose installation instructions on a headless raspberry pi setup.
 
-### PIP
+## PIP
 
 ```bash
 sudo apt-get install python3-pip

@@ -4,17 +4,17 @@ Since editing rc.local have problem with the latest [Raspbian Stretch](https://w
 
 De <[https://tutorial.cytron.io/2018/07/11/auto-run-raspberry-pi-script-cron/](https://tutorial.cytron.io/2018/07/11/auto-run-raspberry-pi-script-cron/)>
 
-## EDITING CRONTAB
+## Editing Crontab
 
 Run crontab with the -e flag to edit the cron table:
 
 crontab -e
 
-### SELECT AN EDITOR
+### Select an editor
 
 The first time you run crontab you’ll be prompted to select an editor; if you are not sure which one to use, choose nano by pressing Enter.
 
-### RUN A TASK ON REBOOT
+### Run a task on reboot
 
 To run a command every time the Raspberry Pi starts up, write @reboot. For example:
 

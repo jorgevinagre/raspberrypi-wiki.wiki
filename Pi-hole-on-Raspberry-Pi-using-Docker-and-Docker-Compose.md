@@ -1,3 +1,5 @@
+# Pi-hole on Raspberry Pi using Docker and Docker Compose
+
 [Original article](https://burakkarakan.com/blog/pihole-on-raspberry-using-pi-docker-and-docker-compose/)
 
 Tips
@@ -14,41 +16,49 @@ IP addresses will constantly change in any network, and for the rest of our guid
 
 Let’s start with the router IP:
 
-```
+```bash
 ip r | grep default
 ```
 
 The output will look like this:
-```
+
+```bash
 default via 192.168.0.1 dev eth0 src 192.168.0.2 metric 202
 ```
+
 The first IP address, 192.168.0.1 in my case, is the IP address of our router. Take note of this value, you’ll need it later.
 
 Next, run the following command to get your current private IP:
-```
+
+```bash
 ifconfig -a | grep -A 1 eth0 | grep inet
 ```
 
 This will output something like this:
-```
+
+```bash
 inet 192.168.0.2  netmask 255.255.255.0  broadcast 192.168.0.255
 ```
+
 The IP address right next to the inet one, 192.168.0.2 in my case, is your private IP. Take a note of this value too.
 
 Now the last step, run the following command:
-```
+
+```bash
 sudo nano /etc/dhcpcd.conf
 ```
 
 This will open up the editor for the configuration file, scroll to the bottom of the file and add the following lines:
-```
+
+```bash
 interface eth0
 static ip_address=<YOUR_PRIVATE_IP_ADDRESS_HERE>
 static routers=<YOUR_ROUTER_IP_HERE>
 ```
 
 In my case, these lines look as follows:
-```
+
+```bash
 interface eth0
 static ip_address=192.168.0.2
 static routers=192.168.0.1
@@ -65,7 +75,8 @@ We wanted to be able to define our containers declaratively and store them in ve
 <script src="https://gist.github.com/jorgevinagre/d9d5cc98ba8985788e47fba01dc4c4c6.js"></script>
 
 That’s all actually. Once you have this file, all you have to do is:
-```
+
+```bash
 docker-compose up -d
 ```
 
@@ -73,7 +84,7 @@ This will start Pi-hole on your Raspberry Pi. Give it a few minutes, and afterwa
 
 The pihole admin can be reached at
 
-```
+```bash
 http://<rpi_ip_or_name>/admin
 ```
 

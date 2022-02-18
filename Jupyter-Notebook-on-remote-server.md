@@ -1,11 +1,11 @@
+# Jupyter notebook on remote server
+
 Refs :
 
-- https://blog.domski.pl/jupyter-notebook-server-on-raspberry-pi/ 
-- https://www.instructables.com/id/Jupyter-Notebook-on-Raspberry-Pi/
-- https://amber-md.github.io/pytraj/latest/tutorials/remote_jupyter_notebook
-- https://jupyter-notebook.readthedocs.io/en/stable/public_server.html
-
- 
+- <https://blog.domski.pl/jupyter-notebook-server-on-raspberry-pi/>
+- <https://www.instructables.com/id/Jupyter-Notebook-on-Raspberry-Pi/>
+- <https://amber-md.github.io/pytraj/latest/tutorials/remote_jupyter_notebook>
+- <https://jupyter-notebook.readthedocs.io/en/stable/public_server.html>
 
 ## Update dependencies
 
@@ -22,11 +22,9 @@ Update these dependencies first(jutypter-core and jupyter-client packages)
     reboot
     sudo pip3 install jupyter
 
-  
 Create config file
 > $ jupyter notebook --generate-config
 
- 
 Add password:
 > $ jupyter notebook password
 
@@ -38,7 +36,7 @@ You can start to customize it from there on. Open the file and insert following 
 > c.NotebookApp.ip = '*'
 > c.NotebookApp.port = 5555
 
-The first line allows incoming connections from any IP address. This is a beginning if you would like to host the Jupyter server while the Raspberry Pi is directly connected to your ISP. The second line says that the server should listen on port number 5555. By default it listens on 8888. Feel free to change it! Now, when you run your server it will be available under URL http://localhost:5555.
+The first line allows incoming connections from any IP address. This is a beginning if you would like to host the Jupyter server while the Raspberry Pi is directly connected to your ISP. The second line says that the server should listen on port number 5555. By default it listens on 8888. Feel free to change it! Now, when you run your server it will be available under URL <http://localhost:5555>.
 
 You can add one other line to the configuration file, namely:
 
@@ -46,7 +44,7 @@ You can add one other line to the configuration file, namely:
 
 As the name suggest the server will not start a browser. It is pretty useful if you run your Jupyter server via script and do not want it to open a browser every time you start it.
 
-Try to access your server with this URL http://localhost:5555 or http://RASPBERRY_PI_IP_ADDRESS:5555 from your local network
+Try to access your server with this URL <http://localhost:5555> or <http://RASPBERRY_PI_IP_ADDRESS:5555> from your local network
 
 To change the initial directory find the config line
 
@@ -66,5 +64,4 @@ to start the notebook server
 On local machine(tunnel to Raspberry Pi)
 > ssh -f pi@rpi-pibow -L [YYYY]:localhost:[XXXX] -N
 
-  
 You can now enter localhost:[YYYY] in your favorite browser to use the remote notebook!
