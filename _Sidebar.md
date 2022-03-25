@@ -5,18 +5,18 @@
   - [Updating and Upgrading Raspberry Pi][update_upgrade_rpi]
   - [Update all python3 packages][update_all_p3_packages]
   - [GPIO][gpio]
-  - [Headless raspberry pi setup][headless_raspberry_pi_setup]
+  - [Headless Raspberry Pi setup][headless_raspberry_pi_setup]
   - [Crontab][contab]
   - [Install docker and docker compose on raspberry pi][Install_docker_and_docker_compose_raspberry_pi]
   - [Jupyter notebook on remote server][jupyter_notebook_remote_server]
   - [Lux scale][lux_scale]
-  - [Pi-hole on Raspberry Pi using Docker and Docker Compose][pi_hole_using_docker_docker_compose]
+  - [Install Pi-hole on Raspberry Pi using Docker and Docker Compose][pi_hole_using_docker_docker_compose]
 - Docker
   - [Examples][docker_examples]
   - [Pi Hole][pi_hole]
   - [Push-your-first-image-to-a-private-Docker-container-registry-using-the-Docker-CLI][push_docker_private_container]
 - Git
-  - [Prune][git_prune]
+  - [Git prune][git_prune]
   - [Clean ignored files][clean_ignored_files]
 - Other
   - [How to use Windows 10's built-in OpenSSH to automatically SSH into a remote Linux machine][win_ssh]
