@@ -1,4 +1,4 @@
-# Update all python3 packages on Raspberry Pi
+# Update all Python 3 packages on Raspberry Pi
 
 Update PIP
 

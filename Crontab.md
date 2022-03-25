@@ -10,7 +10,9 @@ De <[https://tutorial.cytron.io/2018/07/11/auto-run-raspberry-pi-script-cron/](h
 
 Run crontab with the -e flag to edit the cron table:
 
+```bash
 crontab -e
+```
 
 ### Select an editor
 
@@ -20,10 +22,14 @@ The first time you run crontab you’ll be prompted to select an editor; if you 
 
 To run a command every time the Raspberry Pi starts up, write @reboot. For example:
 
-> @reboot python /home/pi/myscript.py
+```bash
+@reboot python /home/pi/myscript.py
+```
 
 This will run your Python script every time the Raspberry Pi reboots. If you want your command to be run in the background while the Raspberry Pi continues starting up, add a space and & at the end of the line, like this:
 
-> @reboot python /home/pi/myscript.py &
+```bash
+@reboot python /home/pi/myscript.py &
+```
 
 De <[https://tutorial.cytron.io/2018/07/11/auto-run-raspberry-pi-script-cron/](https://tutorial.cytron.io/2018/07/11/auto-run-raspberry-pi-script-cron/)>

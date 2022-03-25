@@ -4,13 +4,13 @@
 
 Tips
 
-**Changing the default SSH password**
+## Changing the default SSH password
 
 By default, SSH access is enabled for the user pi with the password raspberry, which is not a very safe default to keep on, therefore let’s go ahead and change the password.
 
 To change the password, simply type `passwd` and hit the Enter key. This should show you a simple form to change your password. Make sure to set a strong password.
 
-**Set a static IP on your Raspberry Pi**
+## Set a static IP on your Raspberry Pi
 
 IP addresses will constantly change in any network, and for the rest of our guide and the Pi-hole use-case, it is important to have a static IP set for our Raspberry Pi so that even if it disconnects, the IP address won’t change. TO do that, we need to run a couple of simple commands, gather the outputs, and write them to another file in the end.
 
@@ -66,9 +66,9 @@ static routers=192.168.0.1
 
 That’s it, you did it! At this point, you need to reboot your Raspberry Pi with a sudo reboot command for the changes to take effect; however, the following section will also require you to do that as well, so if you are gonna follow along with the guide, then you can keep going and restart later when Docker installation requires it.
 
-**Install Docker and Compose**
+## Install Docker and Compose
 
-Docker Compose
+### Docker Compose
 
 We wanted to be able to define our containers declaratively and store them in version control, therefore we’ll use Docker Compose. Create a directory for your project, then create a file called `docker-compose.yml`. Put the following content into this file:
 
