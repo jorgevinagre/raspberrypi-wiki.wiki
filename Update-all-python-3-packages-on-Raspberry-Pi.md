@@ -1,5 +1,7 @@
 # Update all Python 3 packages on Raspberry Pi
 
+Source [here](<https://www.activestate.com/resources/quick-reads/how-to-update-all-python-packages/>)
+
 Update PIP
 
 ```bash
@@ -9,13 +11,13 @@ sudo pip3 install --upgrade pip
 List outdated packges
 
 ```bash
-sudo pip3 list -o --format columns 
+sudo pip3 list --outdated
 ```
 
 Update python packages
 
 ```bash
-sudo pip3 freeze — local | grep -v '^\-e' | cut -d = -f 1 | xargs -n1 sudo pip3 install -U 
+sudo pip3 list --outdated --format=freeze | grep -v '^\-e' | cut -d = -f 1 | xargs -n1 pip3 install -U
 ```
 
 Other packges  :
