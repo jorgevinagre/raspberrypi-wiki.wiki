@@ -8,7 +8,7 @@ Update PIP
 sudo pip3 install --upgrade pip 
 ```
 
-List outdated packges
+List outdated packages
 
 ```bash
 sudo pip3 list --outdated
