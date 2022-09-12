@@ -1,4 +1,4 @@
-# Lux scale
+# Lux scale value tables
 
 [[/images/image-3.png|Lux Scale]]
 
