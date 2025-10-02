@@ -33,10 +33,7 @@ The key's randomart image is:
 +----[SHA256]-----+
 ```
 
-
-
 ## Step 2: Install your public key on the remote machine  
-
 
 >type C:\Users\user\.ssh\id_rsa.pub | ssh pi@tiny-raspberrypi  'cat >> .ssh/authorized_keys'
 

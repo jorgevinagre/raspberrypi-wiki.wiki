@@ -12,9 +12,10 @@
   - [Lux scale][lux_scale]
   - [Install Pi-hole on Raspberry Pi using Docker and Docker Compose][pi_hole_using_docker_docker_compose]
 - Docker
+  - [Docker-Installation-Guides][docker_installation_guides]
   - [Examples][docker_examples]
   - [Pi Hole][pi_hole]
-  - [Push-your-first-image-to-a-private-Docker-container-registry-using-the-Docker-CLI][push_docker_private_container]
+  - [Push-your-first-image-to-a-private-Docker-container-registry-using-the-Docker-CLI][push_docker_private_container]  
 - Git
   - [Git prune][git_prune]
   - [Clean ignored files][clean_ignored_files]
@@ -39,3 +40,4 @@
 [clean_ignored_files]: https://github.com/jorgevinagre/raspberrypi-wiki/wiki/Git---Cleaning-Ignored-Files
 [win_ssh]: https://github.com/jorgevinagre/raspberrypi-wiki/wiki/2-Steps-to-Perform-SSH-Login-Without-Password
 [docker_container_registry]: https://github.com/jorgevinagre/raspberrypi-wiki/wiki/Push-docker-images-to-azure-container-registry
+[docker_installation_guides]: https://github.com/jorgevinagre/raspberrypi-wiki/wiki/Docker-Installation-Guides

@@ -61,7 +61,7 @@ sudo apt-get remove python-configparser
 ## Install Docker Compose
 
 ```bash
-sudo pip3 -v install docker-compose
+sudo apt install docker-compose
 ```
 
 ## (Optional) Enable the Docker system service to start your containers on boot
