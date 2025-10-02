@@ -179,3 +179,33 @@ services:
 ```bash
 docker compose up -d
 ```
+
+## Prometheus monitoring stack
+
+[Prometheus monitoring stack setup guide](https://last9.io/blog/prometheus-with-docker-compose/) is the original article, it´s extensive but it works very well.
+
+It sets up Prometheus, Grafana, cAdvisor and Alertmanager as a complete monitoring solution.
+
+To also monitor RabbitMQ a few changes have to be made to Prometheus configuration file. We have to setup RabbitMQ as datasource.
+
+[As stated in this article](https://blog.devops.dev/rabbitmq-monitoring-setup-with-prometheus-and-grafana-980f1f02bbe1) we have to add a new scrape job to prometheus.yaml
+
+```yaml
+scrape_configs:
+  - job_name: 'rabbitmq'
+    static_configs:
+      - targets: ['<rabbitmq-service>:15692']
+```
+
+### The `<rabbitmq-service>`
+
+Since RabbitMQ is on another container we have to find it´s IP address so that one container that speak to another.
+To find de ip address of the container running RabbitMQ type
+
+```bash
+docker inspect container_ID
+```
+
+where container_ID is the RabbitMQ container ID that can be obtained in Portainer.
+
+The output of this command is in json format. The value of the Gateway field is the container IP address.
