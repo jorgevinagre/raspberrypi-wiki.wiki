@@ -180,6 +180,50 @@ services:
 docker compose up -d
 ```
 
+> Another example with Redis Insights [Set up Redis with RedisInsight using Docker](https://medium.com/@mahmud.ibrahim021/set-up-redis-with-redisinsight-using-docker-for-local-development-64b0c2aad4a7) is the original article
+
+```yaml
+services:
+  redis:
+    image: redis:latest
+    container_name: redis
+    restart: always
+    ports:
+      - '6379:6379'
+    command: redis-server --save 60 1 --loglevel warning --requirepass pimylifeup
+    volumes: 
+      - ./redis-data:/data
+    networks:
+      - redis-network
+    healthcheck:
+          test:
+            - CMD
+            - redis-cli
+            - ping
+          retries: 3
+          timeout: 5s
+  redis-insight:
+      image: redis/redisinsight:latest
+      container_name: redis-insight
+      restart: unless-stopped
+      ports:
+        - "5540:5540"
+      volumes:
+        - redis-insight-data:/data
+      networks:
+        - redis-network
+      depends_on:
+        - redis
+volumes:
+  redis-data:
+    driver: local
+  redis-insight-data:
+    driver: local
+networks:
+  redis-network:
+    driver: bridge
+```
+
 ## Prometheus monitoring stack
 
 [Prometheus monitoring stack setup guide](https://last9.io/blog/prometheus-with-docker-compose/) is the original article, it´s extensive but it works very well.
